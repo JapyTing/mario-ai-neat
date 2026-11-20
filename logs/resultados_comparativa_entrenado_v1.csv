@@ -1,0 +1,13 @@
+config,semilla,x_max,frames,bandera,motivo,frames_quieto
+a,1,2473,1373,False,muerte,169
+a,2,2007,1198,False,muerte,50
+a,3,2474,1102,False,muerte,154
+b0,1,2147,893,False,estancado,160
+b0,2,2470,1033,False,muerte,113
+b0,3,2596,1104,False,estancado,186
+b,1,1433,601,False,muerte,54
+b,2,1433,627,False,muerte,71
+b,3,1434,569,False,muerte,58
+b2,1,2470,1037,False,muerte,127
+b2,2,2473,1113,False,muerte,159
+b2,3,2473,1059,False,muerte,116

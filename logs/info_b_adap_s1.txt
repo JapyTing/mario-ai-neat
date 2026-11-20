@@ -1,0 +1,11 @@
+configuracion: b
+adaptador_salto: True
+semilla: 1
+generaciones_pedidas: 40
+terminacion: ERROR - Internal error adjusting spawn counts: could not match pop_size=100 with min_species_size=2
+poblacion: 100
+tiempo_total_s: 427.1
+python: 3.10.11
+neat-python: 2.0.0
+so: Windows-10-10.0.26300-SP0
+cpu: AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD
