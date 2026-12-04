@@ -27,7 +27,7 @@ ETAPAS = [
     ("0", "regla_sin_ia", "Línea base interna: regla periódica de botones (sin IA)", None, None, False),
     ("1", "neat_A_base", "NEAT config A (población 50, fitness = x_max), sin adaptador",
      "mejor_a_s3.pkl", "config_a.cfg", False),
-    ("2", "neat_B0_fitness_velocidad", "NEAT config B0 (población 100, fitness premia velocidad), sin adaptador",
+    ("2", "neat_B0_fitness_velocidad", "NEAT config B0 (población 50, fitness premia velocidad), sin adaptador",
      "mejor_b0_s3.pkl", "config_b0.cfg", False),
     ("3", "adaptador_salto_A", "El modelo A de la etapa 1 usando el adaptador de salto (suelta A si está atascado)",
      "mejor_a_s3.pkl", "config_a.cfg", True),
