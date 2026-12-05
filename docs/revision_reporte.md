@@ -36,5 +36,4 @@ Se compara el reporte (Google Doc "Documentación del proyecto") con las indicac
 
 ## Pendiente de confirmar con el equipo
 
-- Modelo exacto de la CPU: el README decía "Ryzen 5 5500X", pero los logs reportan "AMD64 Family 23 Model 113" (Zen 2).
 - Cómo entrega el evaluador oficial la RAM al agente (anexo técnico del profesor).

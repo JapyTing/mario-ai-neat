@@ -76,7 +76,7 @@ Detalles de cada corrida: `logs/` (CSV por generación e `info_*.txt` con semill
 
 - Semillas: 1 a 6 (documentadas en `logs/info_*.txt`).
 - Versiones: Python 3.10.11, neat-python 2.0.0, gym 0.26.2, gym-super-mario-bros 7.4.0, nes-py 8.2.1, numpy 1.23.5 (lista completa en `requirements.txt`).
-- Hardware: CPU AMD (`AMD64 Family 23 Model 113`, según `logs/info_*.txt`); la GPU (RTX 4060) no se usa, NEAT corre en CPU. Sistema: Windows 11 (build 26300).
+- Hardware: AMD Ryzen 5 5500X; la GPU (RTX 4060) no se usa, NEAT corre en CPU. Sistema: Windows 11 (build 26300).
 - Cómputo total: 33 corridas de entrenamiento, 99,600 episodios y unas 17 h de CPU (`python src\tabla_reproducibilidad.py` genera el detalle en `logs/tabla_reproducibilidad.md`).
 - Tiempos por corrida: de unos 10 min (40 generaciones, población 50) a unos 95 min (60 generaciones, `b2_v2`).
 - El emulador es determinista: el mismo agente da siempre el mismo resultado.
