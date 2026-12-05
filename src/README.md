@@ -36,6 +36,7 @@ Todos los comandos se ejecutan **desde la raíz del proyecto**.
 | Evaluar todos los modelos entrenados | `python src\evaluar_comparativa.py entrenado` |
 | Generar la carpeta de evolución (GIF y gráfica) | `python src\evolucion.py` |
 | Generar la tabla de reproducibilidad | `python src\tabla_reproducibilidad.py` |
+| Generar las figuras y tablas del reporte | `python src\graficar.py` |
 | Entrenar una configuración | `python src\entrenar.py b2_v2 1 40 adaptador` |
 | Afinar desde el agente final | `python src\entrenar.py b2_v2 1 40 adaptador afinar` |
 
@@ -90,9 +91,10 @@ Detalles de cada corrida: `logs/` (CSV por generación e `info_*.txt` con semill
 ## Estructura
 
 ```
-src/            código (entrenar, evaluar, evaluar_comparativa, evolucion, tabla_reproducibilidad, agente_evaluador, config_a_ram/)
+src/            código (entrenar, evaluar, evaluar_comparativa, evolucion, graficar, tabla_reproducibilidad, agente_evaluador, config_a_ram/)
 modelos/        genomas entrenados (.pkl), incluido agente_final.pkl
 logs/           CSV de entrenamiento, info de corridas y resultados de evaluación
 evolucion/      GIF por etapa, trayectorias.png y resumen.csv
+figuras/        figuras 1-6 y tablas 1-2 del reporte (las genera src/graficar.py; la figura 7 es evolucion/trayectorias.png)
 pruebasSueltas/ verificación de RAM y diagnósticos (demo: ver_jugar.py)
 ```
