@@ -101,3 +101,13 @@ docs/           guion de la demo y revisión del reporte
 figuras/        figuras 1-6 y tablas 1-2 del reporte (las genera src/graficar.py; la figura 7 es evolucion/trayectorias.png)
 pruebasSueltas/ verificación de RAM y diagnósticos (demo: ver_jugar.py)
 ```
+## Licencias y atribuciones
+
+- **Super Mario Bros.** es propiedad de Nintendo. Este repositorio **no incluye la ROM** del juego; la provee el paquete `gym-super-mario-bros`, que indica uso libre solo con fines educativos. Los GIF de `evolucion/gifs/` son capturas de las ejecuciones del agente, incluidas solo como evidencia académica.
+- Bibliotecas usadas y su licencia:
+  - [neat-python](https://github.com/CodeReclaimers/neat-python) 2.0.0: BSD de 3 cláusulas.
+  - [gym-super-mario-bros](https://github.com/Kautenja/gym-super-mario-bros) 7.4.0 (C. Kauten): libre para uso educativo.
+  - [nes-py](https://github.com/Kautenja/nes-py) 8.2.1 (C. Kauten): MIT.
+  - [gym](https://github.com/openai/gym) 0.26.2: MIT.
+  - numpy (BSD), matplotlib (licencia de Matplotlib, basada en PSF) y pyglet (BSD).
+- El algoritmo NEAT es de K. O. Stanley y R. Miikkulainen (2002), *Evolving Neural Networks through Augmenting Topologies*, Evolutionary Computation 10(2), 99–127.
