@@ -37,6 +37,7 @@ Todos los comandos se ejecutan **desde la raíz del proyecto**.
 | Generar la carpeta de evolución (GIF y gráfica) | `python src\evolucion.py` |
 | Generar la tabla de reproducibilidad | `python src\tabla_reproducibilidad.py` |
 | Generar las figuras y tablas del reporte | `python src\graficar.py` |
+| Abrir el notebook de experimentación | `jupyter notebook notebooks\experimentacion.ipynb` |
 | Entrenar una configuración | `python src\entrenar.py b2_v2 1 40 adaptador` |
 | Afinar desde el agente final | `python src\entrenar.py b2_v2 1 40 adaptador afinar` |
 
@@ -95,6 +96,7 @@ src/            código (entrenar, evaluar, evaluar_comparativa, evolucion, graf
 modelos/        genomas entrenados (.pkl), incluido agente_final.pkl
 logs/           CSV de entrenamiento, info de corridas y resultados de evaluación
 evolucion/      GIF por etapa, trayectorias.png y resumen.csv
+notebooks/      experimentacion.ipynb: notebook de experimentación (entregable 6.2)
 docs/           guion de la demo y revisión del reporte
 figuras/        figuras 1-6 y tablas 1-2 del reporte (las genera src/graficar.py; la figura 7 es evolucion/trayectorias.png)
 pruebasSueltas/ verificación de RAM y diagnósticos (demo: ver_jugar.py)
